@@ -1,0 +1,99 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Opiniones - Herbolaria Mexicana</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../assets/css/main.css" />
+    <link rel="stylesheet" href="../assets/css/custom.css" />
+    <noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
+</head>
+<body class="homepage is-preload">
+    
+    <button class="submenu-toggle" onclick="toggleSubmenu()">☰</button>
+
+    <!-- Menú desplegable oculto -->
+    <div id="submenu" class="submenu">
+        <ul>
+            <li><a href="../index.html#contenido">Listado de Plantas</a></li>
+            <li><a href="colaboradores.html#proyectos">Proyectos Relacionados</a></li>
+            <li><a href="preparar_plantas.html">¿Cómo preparar las plantas?</a></li>
+        </ul>
+    </div>
+    
+
+    <div id="page-wrapper">
+        <nav id="nav">
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                </ul>
+        </nav>
+
+        <section id="proyectos" class="wrapper1">
+            <div class="container">
+                <header class="major">
+                    <h2>Comparte tu Opinión</h2>
+                </header>
+
+                <div id="encuesta-container" class="encuesta-container">
+                    <h3>¿Qué te parece la Herbolaria Mexicana?</h3>
+                    <form id="opinionForm">
+                        <div class="form-group">
+                            <label for="nombre">Tu Nombre:</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Tu Correo Electrónico (opcional):</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+                        <div class="form-group">
+                            <label>¿Qué tan satisfecho estás con la información sobre Herbolaria Mexicana que encontraste en nuestro sitio?</label>
+                            <div class="rating-options">
+                                <input type="radio" id="satisfecho5" name="satisfaccion" value="5" required><label for="satisfecho5">Muy Satisfecho</label>
+                                <input type="radio" id="satisfecho4" name="satisfaccion" value="4"><label for="satisfecho4">Satisfecho</label>
+                                <input type="radio" id="satisfecho3" name="satisfaccion" value="3"><label for="satisfecho3">Neutro</label>
+                                <input type="radio" id="satisfecho2" name="satisfaccion" value="2"><label for="satisfecho2">Insatisfecho</label>
+                                <input type="radio" id="satisfecho1" name="satisfaccion" value="1"><label for="satisfecho1">Muy Insatisfecho</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="comentario">Déjanos tu comentario o sugerencia:</label>
+                            <textarea id="comentario" name="comentario" rows="5"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="interes">¿Qué temas de herbolaria te gustaría ver más en el sitio?</label>
+                            <select id="interes" name="interes">
+                                <option value="">Selecciona una opción</option>
+                                <option value="remedios-caseros">Remedios Caseros</option>
+                                <option value="propiedades-plantas">Propiedades de Plantas Específicas</option>
+                                <option value="cultivo">Cultivo de Plantas Medicinales</option>
+                                <option value="historia">Historia de la Herbolaria</option>
+                                <option value="otros">Otros (especificar en comentario)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="button-submit">Enviar Opinión</button>
+                    </form>
+                </div>
+
+                <div id="opiniones-container" class="opiniones-table-container">
+                    <h3>Opiniones de Nuestros Usuarios</h3>
+                    <div id="tabla-opiniones-placeholder">
+                        <p>Cargando opiniones...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div id="footer">
+            <div class="copyright">
+                <ul class="menu">
+                    <li>&copy; Herbolaria Mexicana. Todos los derechos reservados.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <script src="../js/opiniones_scripts.js"></script>
+    <script src="../js/scripts.js"></script>
+</body>
+</html>

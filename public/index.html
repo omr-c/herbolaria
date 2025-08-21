@@ -1,0 +1,143 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Herbolaria Mexicana</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/custom.css" />
+    <link rel="stylesheet" href="../assets/css/admin.css" />
+    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+</head>
+<body class="homepage is-preload">
+
+    <!-- Botón del menú desplegable -->
+    <button class="submenu-toggle" onclick="toggleSubmenu()">☰</button>
+
+    <!-- Menú desplegable oculto -->
+    <div id="submenu" class="submenu">
+        <ul>
+            <li><a href="#" onclick="abrirModal()">¿Cuándo ir al Doctor?</a></li>
+            <li><a href="index.html#contenido">Listado de Plantas</a></li>
+            <li><a href="pages/colaboradores.html#proyectos">Proyectos Relacionados</a></li>
+            <li><a href="pages/preparar_plantas.html">¿Cómo preparar las plantas?</a></li>
+            <li><a href="pages/opiniones.html">Opiniones</a></li>
+        </ul>
+    </div>
+    <!-- Modal -->
+    <div id="modalDoctor" class="modal">
+        <div class="modal-content">
+            <span class="cerrar" onclick="cerrarModal()">&times;</span>
+            <h2> <strong>¿Cuándo ir al Doctor?</strong></a>
+            <p>Si los síntomas persisten por más de 3 días o empeoran, es importante consultar a un profesional de la salud.</p>
+            <p>Hay casos en los que la ayuda casera no es suficiente o que las plantas sólo pueden ayudar a la cura, no curar. Si hay estos síntomas lo mejor es ir al doctor: <br>
+• Pérdida de mucha sangre por cualquier vía. <br>
+• Tos con sangre. <br>
+• Un aspecto azul de los labios y uñas (si es algo nuevo). <br>
+• Gran dificultad al respirar, que no se alivia con el descanso. <br>
+• Cuando no se puede despertar al enfermo. <br>
+• Debilidad tan grande que se desmaya al pararse. <br>
+• Un día o más sin poder orinar. <br>
+• Un día o más sin poder tomar líquidos. <br>
+• Vómitos o diarrea que dura más de un día, o más de unas horas en niños chiquitos. <br>
+• Excremento muy negro, como alquitrán, o vómitos con sangre o excremento. <br>
+• Dolor continuo y agudo del estómago con vómitos en una persona que no tiene diarrea o no puede obrar. <br>
+• Cualquier dolor agudo que dura sin descanso por más de 3 días. <br>
+• Nuca tiesa y espalda doblada para atrás, con la quijada tiesa o sin la quijada tiesa. <br>
+• Convulsiones (ataques) en una persona con mucha calentura o enfermedad grave. <br>
+• Calentura alta (más de 39 grados) que no se puede bajar o que dura más de 4 ó 5días. <br>
+• Pérdida de peso poco a poco durante mucho tiempo. • Orines con sangre. <br>
+• Llagas que crecen y no se alivian con tratamiento. <br>
+• Cualquier bola o bulto en cualquier parte del cuerpo que va creciendo. <br>
+• Dificultades con el embarazo, en el parto o después del parto: <br>
+- Hemorragia durante el embarazo. <br>
+- Hinchazón de la cara y problemas de la vista en los últimos meses. <br>
+- Tardanza con los dolores del parto una vez que se haya reventado la fuente. <br>
+- Mucha hemorragia.</p>
+        </div>
+    </div>
+    <div id="page-wrapper">
+        <nav id="nav">
+            <ul>
+                <li><a href="pages/quienes-somos.html">¿Quiénes somos?</a></li>
+                <li><a href="pages/colaboradores.html">Colaboradores y Proyectos</a></li>
+                <li><a href="pages/contacto.html">Contáctanos</a></li>
+                
+            </ul>
+        </nav>
+        <!-- Header -->
+        <div id="header">
+            <div class="inner">
+                <header>
+                    <h1><a href="index.html" id="logo">Herbolaria Mexicana</a></h1>
+                    <hr />
+                    <p>Conectando naturaleza y bienestar</p>
+                </header>
+                <footer>
+                    <a href="#contenido" class="button circled scrolly">Explorar</a>
+                </footer>
+            </div>
+        </div>
+
+        <!-- Banner con video de fondo -->
+        <section id="banner">
+            <video autoplay muted loop>
+                <source src="assets/videos/fondo.mp4" type="video/mp4">
+            </video>
+            <div class="banner-overlay"></div>
+            <header>
+                <h2><strong>Bienvenido a Herbolaria Mexicana</strong></h2>
+                <p>Descubre el poder de las plantas medicinales tradicionales</p>
+            </header>
+        </section>
+
+        <!-- Sección de búsqueda -->
+        <section id="contenido" class="wrapper style2">
+            <div class="container">
+                <header class="major">
+                    <h2><strong>Listado de Plantas Mexicanas</strong></h2>
+                </header>
+                <input type="text" id="buscador" placeholder="Buscar una planta, uso u enfermedad...">
+                <div class="row" id="plantas-container">
+                    <!-- Aquí se mostrarán las tarjetas de plantas -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <div id="footer">
+            <div class="copyright">
+                <ul class="menu">
+                    <li>&copy; Herbolaria Mexicana. Todos los derechos reservados.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <!--<script>
+        function toggleSubmenu() {
+            document.getElementById("submenu").classList.toggle("visible");
+        }
+    </script>-->
+    <script src="js/scripts.js"></script>
+   <!-- <script>
+        function abrirModal() {
+            document.getElementById('modalDoctor').style.display = 'block';
+        }
+        
+        function cerrarModal() {
+            document.getElementById('modalDoctor').style.display = 'none';
+        }
+        // Cierra el menú desplegable al hacer clic en cualquier enlace dentro de él
+        document.querySelectorAll('#submenu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('submenu').classList.remove('visible');
+            });
+        });
+        window.addEventListener('DOMContentLoaded', () => {
+            const modal = document.getElementById('modalDoctor');
+            if (modal) modal.style.display = 'none';
+        });
+        
+        </script>     -->   
+</body>
+</html>

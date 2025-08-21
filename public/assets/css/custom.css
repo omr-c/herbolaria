@@ -1,0 +1,534 @@
+/* Fondo negro global para sobrescribir el fondo claro */
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #000000 !important;
+    color: #000000;
+}
+
+/* Buscador estilizado */
+#buscador {
+    width: 60%;
+    padding: 12px 18px;
+    font-size: 1em;
+    border-radius: 30px;
+    border: 1px solid #bbb;
+    background-color: #fff;
+    margin: 30px auto 40px auto;
+    display: block;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: all 0.2s ease;
+    text-align: center;
+    color: #444;
+}
+
+#buscador::placeholder {
+    color: #999;
+}
+
+#buscador:focus {
+    outline: none;
+    border-color: #6abf69;
+    box-shadow: 0 0 0 2px rgba(106, 191, 105, 0.3);
+}
+
+.submenu-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    padding: 0; /* Elimina espacio interno que lo hace ovalado */
+    background-color: #ef8376;
+    color: white;
+    font-size: 24px;
+    border: none;
+    border-radius: 50%; /* Redondeo perfecto */
+    cursor: pointer;
+    z-index: 1002;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+    line-height: 1;
+    min-width: unset;
+}
+
+
+.submenu-toggle:hover {
+    background-color: #e46253;
+}
+
+
+/* Menú desplegable */
+.submenu {
+    display: none;
+    position: fixed;
+    top: 75px;
+    right: 20px;
+    background-color: #000000;
+    border: 1px solid #ef8376;
+    border-radius: 8px;
+    padding: 10px 15px;
+    z-index: 1001;
+}
+
+.submenu.visible {
+    display: block;
+}
+
+.submenu a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin: 5px 0;
+}
+
+.submenu a:hover {
+    text-decoration: underline;
+}
+
+/* Fondo de video en el banner */
+#banner {
+    position: relative;
+    overflow: hidden;
+}
+
+#banner video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+#banner header {
+    position: relative;
+    z-index: 2;
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../images/fondo-intermedio.png');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.4;
+    z-index: 1;
+}
+
+/* Fondo detrás del header */
+#header {
+    position: relative;
+    background: none;
+    z-index: 2;
+}
+
+#header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../images/fondo-intermedio.png');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.4;
+    z-index: 0;
+}
+
+#header .inner,
+#nav {
+    position: relative;
+    z-index: 2;
+}
+#contenido .container {
+    text-align: center;
+}
+/* Estilo para las tarjetas de plantas */
+.plant-card {
+    background-color: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.plant-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.plant-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: #e67360;
+}
+
+.plant-card p {
+    font-size: 0.95rem;
+    color: #333;
+    margin-bottom: 0.3rem;
+}
+.card-planta {
+    width: 100%;
+    max-width: 400px;
+    margin: 1rem auto;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+.card-header h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #2c3e50;
+    text-align: center;
+}
+
+.card-body p {
+    margin: 8px 0;
+    font-size: 1rem;
+    color: #333;
+}
+.card-planta .planta-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.planta-img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+}
+
+  
+  .modal-content {
+    background-color: #ff000091; /* Rojo fuerte */
+    color: #ffffff00;               /* Texto blanco */
+    margin: 10% auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 800px;
+    position: relative;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0);
+  }
+  
+  .modal-content h3 {
+    color: #ffd6d6; /* Tono claro para títulos */
+  }
+  
+  .modal-content p {
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: left;
+    color: #fff; /* Asegura que el texto sea legible */
+  }
+  
+  .cerrar {
+    color: #fff;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .cerrar:hover {
+    color: #ffd6d6;
+  }
+  .proyectos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    margin-top: 20px;
+    padding: 10px;
+}
+.proyecto-card iframe {
+    color: white;
+    margin-top: 10px;
+    border-radius: 8px;
+  }
+  /* Estilos para la sección de la encuesta */
+.encuesta-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 40px;
+}
+
+.encuesta-container h3 {
+    color: #4CAF50; /* Un verde asociado a la herbolaria */
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea,
+.form-group select {
+    width: calc(100% - 20px); /* Ajusta para padding */
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    box-sizing: border-box; /* Asegura que el padding no aumente el ancho */
+}
+
+.form-group textarea {
+    resize: vertical; /* Permite al usuario ajustar la altura */
+    min-height: 100px;
+}
+
+.rating-options input[type="radio"] {
+    margin-right: 5px;
+}
+
+.rating-options label {
+    display: inline-block;
+    margin-right: 15px;
+    font-weight: normal; /* Para que no sea tan negrita como las labels principales */
+}
+
+.button-submit {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: #4CAF50; /* Color primario para el botón */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button-submit:hover {
+    background-color: #45a049; /* Tono más oscuro al pasar el ratón */
+}
+
+/* Estilos para la tabla de opiniones */
+.opiniones-table-container {
+    margin-top: 40px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.opiniones-table-container h3 {
+    color: #0056b3; /* Un color diferente para distinguir de la encuesta */
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+.opiniones-table {
+    width: 100%;
+    border-collapse: collapse; /* Elimina el espacio entre celdas */
+    margin-top: 20px;
+}
+
+.opiniones-table th,
+.opiniones-table td {
+    border: 1px solid #ddd; /* Bordes suaves para las celdas */
+    padding: 12px;
+    text-align: left;
+}
+
+.opiniones-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    color: #333;
+    text-transform: uppercase; /* Para que los encabezados destaquen */
+    font-size: 0.9em;
+}
+
+.opiniones-table tr:nth-child(even) {
+    background-color: #f9f9f9; /* Raya las filas para facilitar la lectura */
+}
+
+.opiniones-table tr:hover {
+    background-color: #f1f1f1; /* Efecto al pasar el ratón sobre la fila */
+}
+/* Estilos para la pregunta de satisfacción */
+.rating-options {
+    display: flex; /* Para que las opciones estén en una fila */
+    justify-content: center; /* Centra las estrellas */
+    gap: 15px; /* Espacio entre las opciones */
+    margin-top: 15px;
+}
+
+.rating-options input[type="radio"] {
+    /* Oculta los radio buttons nativos */
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    pointer-events: none; /* Asegura que no interfiera con el clic en la etiqueta */
+}
+
+.rating-options label {
+    cursor: pointer;
+    font-size: 1.2em; /* Tamaño del texto */
+    color: #666; /* Color del texto por defecto */
+    transition: color 0.3s ease;
+    padding: 5px 10px; /* Un poco de padding para hacerlos más clicables */
+    border-radius: 5px;
+    user-select: none; /* Evita que el texto se seleccione al hacer doble clic */
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Estilos cuando una opción está seleccionada */
+.rating-options input[type="radio"]:checked + label {
+    color: #4CAF50; /* Color verde cuando está seleccionado */
+    font-weight: bold;
+    background-color: #e6ffe6; /* Fondo suave para la opción seleccionada */
+    border: 1px solid #4CAF50;
+}
+
+/* Efecto hover en las etiquetas */
+.rating-options label:hover {
+    color: #333; /* Un poco más oscuro al pasar el ratón */
+    background-color: #f0f0f0;
+}
+
+/* Si quieres añadir estrellas o iconos (necesitarías una librería de iconos como Font Awesome) */
+/* Ejemplo con Font Awesome (requiere incluir la librería en tu HTML <head>) */
+/* <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> */
+
+/* Puedes añadir un ícono de estrella antes del texto de la etiqueta */
+.rating-options label::before {
+    font-family: "Font Awesome 5 Free"; /* Si usas Font Awesome 5 */
+    font-weight: 900; /* Para solid stars */
+    content: "\f005"; /* Unicode para un icono de estrella sólida */
+    color: #ccc; /* Color de estrella por defecto */
+    margin-right: 5px;
+    font-size: 1.1em;
+}
+
+/* Color de las estrellas cuando están seleccionadas */
+.rating-options input[type="radio"]:checked + label::before {
+    color: #FFD700; /* Dorado para estrellas seleccionadas */
+}
+
+/* Estilos específicos para cada nivel de satisfacción si quieres más granularidad */
+/* Por ejemplo, para poner estrellas solo en el 5 */
+#satisfecho5 + label::before { content: "\f005"; color: #FFD700; }
+#satisfecho4 + label::before { content: "\f005"; color: #FFD700; } /* Y así para todas */
+/* O si quieres que la estrella aparezca solo cuando está seleccionada */
+/* .rating-options label::before { content: ''; } */
+/* .rating-options input[type="radio"]:checked + label::before { content: "\f005"; color: #FFD700; } */
+
+/* --- ESTILOS PARA LAS TARJETAS DE PREPARACIONES --- */
+.cards-grid {
+    display: grid;
+    /* Esto crea columnas responsivas:
+       - auto-fit: ajusta el número de columnas para llenar el espacio disponible.
+       - minmax(300px, 1fr): cada columna tendrá un mínimo de 300px y un máximo de 1 parte del espacio disponible. */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; /* Espacio entre las tarjetas */
+    padding: 20px 0;
+    justify-items: center; /* Centra las tarjetas en la cuadrícula si hay espacio extra */
+}
+
+.preparation-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden; /* Asegura que cualquier contenido que sobresalga (como bordes redondeados de imagen) se oculte */
+    display: flex;
+    flex-direction: column; /* Organiza el contenido de la tarjeta en columna (imagen, texto, enlace) */
+    width: 100%;
+    max-width: 350px; /* Limita el ancho máximo de la tarjeta para pantallas grandes */
+    transition: transform 0.2s ease-in-out; /* Suave animación al pasar el mouse */
+}
+
+.preparation-card:hover {
+    transform: translateY(-5px); /* Pequeño efecto de elevación al pasar el mouse */
+}
+
+.preparation-card img {
+    width: 100%;
+    height: 200px; /* Altura fija para las imágenes de las tarjetas */
+    object-fit: cover; /* Asegura que la imagen cubra el área sin distorsionarse, recortando si es necesario */
+    border-bottom: 1px solid #eee; /* Separador sutil entre imagen y contenido */
+}
+
+.preparation-card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Permite que este div crezca y ocupe el espacio disponible, empujando el enlace de video hacia abajo */
+}
+
+.preparation-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 1.5em; /* Tamaño del título */
+}
+
+.preparation-card p {
+    font-size: 0.95em;
+    color: #666;
+    line-height: 1.6; /* Altura de línea para mejor legibilidad */
+    margin-bottom: 15px;
+    flex-grow: 1; /* Permite que la descripción crezca y empuje el enlace de video hacia abajo si es larga */
+}
+
+.preparation-card .video-link {
+    display: inline-block; /* Permite aplicar padding y centrar el texto */
+    background-color: #ff0000; /* Color de YouTube */
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none; /* Quita el subrayado predeterminado */
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px; /* Espacio entre la descripción y el enlace */
+    transition: background-color 0.2s ease;
+    align-self: flex-start; /* Alinea el botón a la izquierda */
+}
+
+.preparation-card .video-link:hover {
+    background-color: #cc0000; /* Color más oscuro al pasar el mouse */
+}
+

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Proyectos</title>
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body>
+  <h2>Agregar Nuevo Proyecto</h2>
+
+  <form action="../db/agregar_proyecto.php" method="POST">
+    <input type="text" name="titulo" placeholder="Nombre del proyecto" required>
+    <textarea name="descripcion" placeholder="Descripción corta" required></textarea>
+    <input type="text" name="enlace" placeholder="URL del proyecto (YouTube o sitio web)" required>
+    <button type="submit">Guardar Proyecto</button>
+  </form>
+
+  <div style="text-align: center; margin-top: 20px;">
+    <a href="ver_proyectos.php">
+      <button type="button">Ver Proyectos Registrados</button>
+    </a>
+  </div>
+</body>
+</html>

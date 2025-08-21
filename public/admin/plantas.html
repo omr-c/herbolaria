@@ -1,0 +1,17 @@
+<link rel="stylesheet" href="../assets/css/admin.css">
+<h2>Agregar nueva planta</h2>
+</div>
+<form action="../db/agregar_planta.php" method="POST" enctype="multipart/form-data">
+    <input type="text" name="nombre" placeholder="Nombre de la planta" required><br>
+    <textarea name="descripcion" placeholder="Descripcion" required></textarea><br>
+    <input type="file" name="imagen" accept="image/*"><br>
+    <input type="text" name="parte_empleada" placeholder="Parte empleada"><br>
+    <input type="text" name="usos" placeholder="Usos"><br>
+    <input type="text" name="preparacion" placeholder="Preparacion"><br>
+    <input type="text" name="caracteristicas" placeholder="Caracteristicas"><br>
+    <input type="text" name="temporada" placeholder="Temporada"><br>
+    <button type="submit">Guardar</button>
+    <a href="admin_ver_plantas.php">
+        <button type="button" style="margin-top: 10px; background-color: #27ae60;">Ver Plantas Registradas</button>
+    </a>
+</form>
